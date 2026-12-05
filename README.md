@@ -70,9 +70,9 @@ A website that lets you run a **Tor Snowflake proxy right in your browser**, hel
 
 I run a Tor Snowflake proxy to help people bypass censorship and surveillance.
 
-| Period | People Helped |
-|---|---|
-| **2025** | 61,550 (≈1.4 TB donated to the Tor network) |
+| Period | People Helped | Network Bandwidth Donated to the Tor network
+|---|---|---| 
+| **2025** | 61,550 | ≈1.4 Terabytes |
 | **2026** (through December 1st) | 115,789 and counting |
 | **All Time Total**| 177,339 and counting |
 
