@@ -24,8 +24,8 @@ I'm a security researcher with a passion for cybersecurity and digital privacy. 
 
 | 🔒 | 🏆 | 📰 | 💼 |
 |:---:|:---:|:---:|:---:|
-| **30+** | **7x** | **12** | **2+** |
-| Vulnerabilities disclosed | Hacker Halls of Fame | Articles published | Years professional experience |
+| **40+** | **7x** | **12** | **2+** |
+| Vulnerabilities reported | Hacker Halls of Fame | Articles published | Years professional experience |
 
 **Focus areas:** `Bug Bounties` · `Security Research` · `Privacy` · `JavaScript`
 
