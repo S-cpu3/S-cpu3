@@ -73,8 +73,8 @@ I run a Tor Snowflake proxy to help people bypass censorship and surveillance.
 | Period | People Helped | Network Bandwidth Donated to the Tor network
 |---|---|---| 
 | **2025** | 61,550 | ≈1.4 Terabytes |
-| **2026** (through December 1st) | 115,789 and counting |
-| **All Time Total**| 177,339 and counting |
+| **2026** (through December 10th) | 118,494 and counting |
+| **All Time Total**| 180,044 and counting |
 
 Live, per-month stats are on the [website](https://s-cpu3.github.io/Aarons-Website/#tor-charts).
 
